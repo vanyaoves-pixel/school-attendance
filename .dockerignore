@@ -1,5 +1,0 @@
-data/
-*.sqlite*
-.env
-.git
-node_modules/
